@@ -1,508 +1,616 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH2/exact-equations</loc>
-    <lastmod>2025-12-04T07:20:23.095Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/dram</loc>
+    <lastmod>2026-12-07T21:21:02.384Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH2/integrating-factor</loc>
-    <lastmod>2025-12-04T07:21:28.233Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/out-of-order</loc>
+    <lastmod>2026-10-01T00:36:10.049Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/Wronskian-determinant</loc>
-    <lastmod>2025-12-04T07:28:09.525Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/raid</loc>
+    <lastmod>2026-12-11T01:26:42.373Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/fundamental-set</loc>
-    <lastmod>2025-05-15T17:09:42.951Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/cache-archiecture</loc>
+    <lastmod>2026-12-04T02:13:01.707Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/order-reduce-by-substitution</loc>
-    <lastmod>2025-12-04T07:23:17.463Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/coherence</loc>
+    <lastmod>2026-12-11T00:16:34.007Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/reduction-of-Order</loc>
-    <lastmod>2025-12-04T07:25:35.541Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/dependencies</loc>
+    <lastmod>2026-10-01T00:38:58.585Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/repeated-root</loc>
-    <lastmod>2025-12-04T07:25:57.802Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/direction-branch-prediction</loc>
+    <lastmod>2026-12-11T01:25:40.560Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/solution-difference</loc>
-    <lastmod>2025-05-15T17:05:35.651Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/improve-cache-performance</loc>
+    <lastmod>2026-12-04T02:59:22.650Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH3/variation-of-parameters</loc>
-    <lastmod>2025-12-04T07:26:42.072Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/multiprocessors</loc>
+    <lastmod>2026-12-10T05:29:55.301Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH4/Abel's-identity</loc>
-    <lastmod>2025-12-04T07:28:24.823Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/multithreading</loc>
+    <lastmod>2026-12-10T05:36:30.301Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH4/characteristic-polynomial</loc>
-    <lastmod>2025-12-04T07:32:36.727Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/prefetching</loc>
+    <lastmod>2026-12-04T03:11:02.757Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH4/linear-differential-operator</loc>
-    <lastmod>2025-12-04T07:32:43.595Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/readme</loc>
+    <lastmod>2026-12-15T20:24:53.421Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH5/radius-of-convergence</loc>
-    <lastmod>2025-12-04T07:33:44.959Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/advancearchitecture/target-branch-prediction</loc>
+    <lastmod>2026-10-01T00:11:22.040Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH5/series-solutions</loc>
-    <lastmod>2025-12-04T07:34:02.739Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/composite-scheme</loc>
+    <lastmod>2026-12-15T20:23:25.281Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH7/systems-of-first-order-ODEs</loc>
-    <lastmod>2025-12-04T07:36:59.792Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/cyclic-group-constructing</loc>
+    <lastmod>2026-12-15T05:33:40.888Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/CH9/stability</loc>
-    <lastmod>2025-05-15T15:31:44.911Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/hmac</loc>
+    <lastmod>2026-12-14T23:44:23.518Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/</loc>
-    <lastmod>2025-05-15T15:05:54.940Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/mac</loc>
+    <lastmod>2026-11-19T22:42:29.657Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/readme</loc>
-    <lastmod>2025-08-21T01:08:26.182Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/merkle-damg%C3%A5rd-transform</loc>
+    <lastmod>2026-11-19T23:29:34.553Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/DifferentialEquation/recap</loc>
-    <lastmod>2025-12-04T07:37:19.763Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/shannon-secure</loc>
+    <lastmod>2026-12-14T23:43:24.187Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Bellman-Ford</loc>
-    <lastmod>2025-12-06T00:13:28.553Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/symmetric-encryption</loc>
+    <lastmod>2026-12-14T23:45:26.397Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Breath-first-search</loc>
-    <lastmod>2025-12-06T00:12:53.036Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/birthday-attack</loc>
+    <lastmod>2026-11-19T23:19:57.051Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/DAG-SSSP</loc>
-    <lastmod>2025-11-11T00:13:16.983Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/cr</loc>
+    <lastmod>2026-12-14T23:43:58.001Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Depth-first-search</loc>
-    <lastmod>2025-12-06T00:13:48.831Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/ind-cca</loc>
+    <lastmod>2026-12-01T23:58:42.491Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Dijkstra</loc>
-    <lastmod>2025-12-06T00:13:52.145Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/ind-cpa</loc>
+    <lastmod>2026-12-15T05:35:43.882Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Kosaraju-and-Sharir</loc>
-    <lastmod>2025-12-06T00:13:58.819Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/int-ctxt</loc>
+    <lastmod>2026-12-02T00:07:38.752Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Tarjan</loc>
-    <lastmod>2025-12-06T00:14:03.100Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/ow</loc>
+    <lastmod>2026-12-02T00:00:37.972Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Topological-sort</loc>
-    <lastmod>2025-12-06T00:14:09.865Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/prfs</loc>
+    <lastmod>2026-12-02T00:00:45.542Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/terminologies</loc>
-    <lastmod>2025-12-04T08:33:57.708Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/advisories/uf-cma</loc>
+    <lastmod>2026-12-02T00:00:50.773Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/readme</loc>
-    <lastmod>2025-12-12T00:25:42.219Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/algorithms</loc>
+    <lastmod>2026-12-15T05:40:49.289Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/timeComplexity/Master-Theorem</loc>
-    <lastmod>2025-12-04T08:34:03.229Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/cyclic</loc>
+    <lastmod>2026-12-15T05:08:54.163Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Byzantine</loc>
-    <lastmod>2026-04-25T01:42:28.851Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/discrete-log</loc>
+    <lastmod>2026-12-15T05:33:06.835Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Central-Middle-Age</loc>
-    <lastmod>2025-08-28T15:36:30.819Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/division</loc>
+    <lastmod>2026-12-15T05:08:49.197Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Early-Middle-Age</loc>
-    <lastmod>2025-08-28T15:32:23.421Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/generator</loc>
+    <lastmod>2026-12-15T05:32:10.911Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Late-Middle-Age</loc>
-    <lastmod>2025-08-28T15:30:27.717Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/group</loc>
+    <lastmod>2026-12-15T05:07:10.863Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/Beowulf</loc>
-    <lastmod>2025-11-09T23:40:46.387Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/order</loc>
+    <lastmod>2026-12-15T05:07:19.112Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/The-Lament-of-the-Lady-of-Ch'in</loc>
-    <lastmod>2025-11-09T23:42:23.395Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/number-theory/subgroup</loc>
+    <lastmod>2026-12-15T05:07:32.175Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/The-Poetic-Edda</loc>
-    <lastmod>2026-05-03T01:41:25.384Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/appliedcryptography/readme</loc>
+    <lastmod>2026-12-15T20:24:59.436Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/Voyage-of-Saint-Brendan</loc>
-    <lastmod>2025-11-09T23:40:31.733Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch2/exact-equations</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/Waltharius</loc>
-    <lastmod>2025-11-09T23:42:47.276Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch2/integrating-factor</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/readme</loc>
-    <lastmod>2025-11-10T00:18:11.155Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/wronskian-determinant</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/travel</loc>
-    <lastmod>2025-08-28T15:42:08.608Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/fundamental-set</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/Band-matrix</loc>
-    <lastmod>2025-12-04T07:37:35.477Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/order-reduce-by-substitution</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/Cholesky-factorization</loc>
-    <lastmod>2025-12-04T17:59:51.117Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/reduction-of-order</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/Forward-backward-substitution</loc>
-    <lastmod>2025-12-04T07:38:05.304Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/repeated-root</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/LU-factorization</loc>
-    <lastmod>2025-12-04T07:39:45.623Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/solution-difference</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/Orthogonal-matrix</loc>
-    <lastmod>2025-12-04T07:39:15.727Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch3/variation-of-parameters</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/Symmetric-positive-definite-matrix</loc>
-    <lastmod>2025-12-04T07:41:20.830Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch4/abel's-identity</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH2/</loc>
-    <lastmod>2025-03-06T04:43:37.151Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch4/characteristic-polynomial</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/Hessenberg-matrix</loc>
-    <lastmod>2025-12-04T07:19:36.381Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch4/linear-differential-operator</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/QR-factorization</loc>
-    <lastmod>2025-12-04T07:44:25.441Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch5/radius-of-convergence</loc>
+    <lastmod>2026-12-15T03:53:49.807Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/Singular-value-decomposition</loc>
-    <lastmod>2025-12-04T07:45:54.789Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch5/series-solutions</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/Vandermonde-matrix</loc>
-    <lastmod>2025-12-04T07:46:41.330Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch7/systems-of-first-order-odes</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/</loc>
-    <lastmod>2025-11-10T01:19:05.789Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/ch9/stability</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/normal-equation</loc>
-    <lastmod>2025-12-04T07:42:12.977Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/readme</loc>
+    <lastmod>2026-12-15T20:25:11.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH3/pseudo-inverse-(Moore-Penrose-Inverse)</loc>
-    <lastmod>2025-12-04T07:42:59.530Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/differentialequation/recap</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/Eigenvalue-and-Eigenvector</loc>
-    <lastmod>2025-12-04T07:50:33.580Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/bellman-ford</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/Krylov-subspace</loc>
-    <lastmod>2025-12-04T07:49:24.104Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/breath-first-search</loc>
+    <lastmod>2026-09-30T23:29:54.629Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/QR-iteration</loc>
-    <lastmod>2025-12-04T07:52:50.246Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/dag-sssp</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/Rayleigh-quotient-iteration</loc>
-    <lastmod>2025-12-04T07:53:09.463Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/depth-first-search</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/Rayleigh-quotient</loc>
-    <lastmod>2025-12-04T07:53:05.623Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/dijkstra</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/Similarity-Transformation</loc>
-    <lastmod>2025-12-04T07:53:19.020Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/kosaraju-and-sharir</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/deflation</loc>
-    <lastmod>2025-12-04T07:46:53.074Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/tarjan</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/</loc>
-    <lastmod>2025-03-06T21:01:43.019Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/algorithms/topological-sort</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/inverse-iteration</loc>
-    <lastmod>2025-12-04T07:47:38.590Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/graph/terminologies</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/orthogonal-iteration</loc>
-    <lastmod>2025-12-04T07:51:29.859Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/readme</loc>
+    <lastmod>2026-12-15T20:25:25.011Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH4/power-iteration</loc>
-    <lastmod>2025-12-04T07:52:36.362Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/timecomplexity/master-theorem</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Aitken's-method</loc>
-    <lastmod>2025-12-04T07:54:27.375Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/byzantine</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Broyden%E2%80%99s-Method</loc>
-    <lastmod>2025-04-11T21:36:37.617Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/central-middle-age</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Jacobian-matrix</loc>
-    <lastmod>2025-12-04T08:02:14.920Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/early-middle-age</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Muller's-method</loc>
-    <lastmod>2025-04-11T21:37:33.991Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/late-middle-age</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Newton's-method---multi</loc>
-    <lastmod>2025-12-04T08:04:34.019Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/lit/beowulf</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Newton's-method</loc>
-    <lastmod>2025-12-04T08:02:51.615Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/lit/the-lament-of-the-lady-of-ch'in</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/Secant's-method</loc>
-    <lastmod>2025-12-04T08:04:41.648Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/lit/the-poetic-edda</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/bisection-method</loc>
-    <lastmod>2025-12-04T07:55:01.588Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/lit/voyage-of-saint-brendan</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/convergence-rate</loc>
-    <lastmod>2025-12-04T08:02:02.915Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/lit/waltharius</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/</loc>
-    <lastmod>2025-04-03T20:10:03.680Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/readme</loc>
+    <lastmod>2026-12-15T20:25:47.339Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/inverse-quadratic-interpolation</loc>
-    <lastmod>2025-04-03T21:39:42.226Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/medievalliteratureandculture/travel</loc>
+    <lastmod>2026-06-05T07:22:52.511Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH5/multiplicity</loc>
-    <lastmod>2025-12-04T08:02:45.456Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/band-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/Hessian-matrix</loc>
-    <lastmod>2025-12-04T08:06:02.709Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/cholesky-factorization</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/Lagrangian-function</loc>
-    <lastmod>2025-12-04T08:06:08.357Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/forward-backward-substitution</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/coercive</loc>
-    <lastmod>2025-12-04T08:05:48.685Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/lu-factorization</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/convex</loc>
-    <lastmod>2025-12-04T08:05:52.148Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/orthogonal-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/critical-points</loc>
-    <lastmod>2025-12-04T08:05:56.339Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/symmetric-positive-definite-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/gradient</loc>
-    <lastmod>2025-12-04T08:05:59.605Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch2/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/</loc>
-    <lastmod>2025-04-11T22:04:42.639Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/hessenberg-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/level-set</loc>
-    <lastmod>2025-12-04T08:06:12.232Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/qr-factorization</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/BFGS-Method</loc>
-    <lastmod>2025-12-04T08:04:50.286Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/singular-value-decomposition</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Conjugate-Gradient-Method</loc>
-    <lastmod>2025-12-04T08:05:03.284Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/vandermonde-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Gauss-Newton-Method</loc>
-    <lastmod>2025-12-04T08:05:13.586Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Levenberg-Marquardt-method</loc>
-    <lastmod>2025-12-04T08:05:19.184Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/normal-equation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Newton's-method</loc>
-    <lastmod>2025-12-04T08:58:50.998Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch3/pseudo-inverse-(moore-penrose-inverse)</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Nonlinear-Least-Squares</loc>
-    <lastmod>2025-12-04T08:05:30.229Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/eigenvalue-and-eigenvector</loc>
+    <lastmod>2026-12-15T04:21:19.804Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/multi/Steepest-Descent-Method</loc>
-    <lastmod>2025-12-04T08:05:34.013Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/krylov-subspace</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/single/Golden-Section-Search</loc>
-    <lastmod>2025-12-04T08:05:37.835Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/qr-iteration</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/single/Newton%E2%80%99s-method</loc>
-    <lastmod>2025-12-04T08:05:43.914Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/rayleigh-quotient-iteration</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/single/Successive-Parabolic-Interpolation</loc>
-    <lastmod>2025-04-12T00:17:40.173Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/rayleigh-quotient</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH6/unimodal</loc>
-    <lastmod>2025-12-04T08:06:24.578Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/similarity-transformation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Chebyshev-Polynomials</loc>
-    <lastmod>2025-12-04T08:07:22.758Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/deflation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Chebyshev-interpolation</loc>
-    <lastmod>2025-12-04T08:06:40.246Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Lagrange-Interpolation</loc>
-    <lastmod>2025-12-04T08:07:35.035Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/inverse-iteration</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Legendre-Polynomials</loc>
-    <lastmod>2025-12-04T08:07:39.864Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/orthogonal-iteration</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Runge's-Phenomenon</loc>
-    <lastmod>2025-05-13T08:53:10.219Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch4/power-iteration</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/Splines</loc>
-    <lastmod>2025-12-04T08:08:10.833Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/aitken's-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/basis-function</loc>
-    <lastmod>2025-12-04T08:06:30.621Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/broyden%E2%80%99s-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/</loc>
-    <lastmod>2025-04-24T19:44:20.291Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/jacobian-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/orthogonal-polynomial-interpolation</loc>
-    <lastmod>2025-12-04T08:07:45.352Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/muller's-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH7/weighted-inner-product</loc>
-    <lastmod>2025-12-04T08:08:26.753Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/newton's-method---multi</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/Gaussian-Quadrature</loc>
-    <lastmod>2025-12-04T08:08:39.749Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/newton's-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/Newton-Cotes-Quadrature</loc>
-    <lastmod>2025-12-04T08:08:45.106Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/secant's-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/Quadrature</loc>
-    <lastmod>2025-12-04T08:08:49.148Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/bisection-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/Richardson-Extrapolation</loc>
-    <lastmod>2025-12-04T08:09:03.418Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/convergence-rate</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/basic-difference</loc>
-    <lastmod>2025-12-04T08:08:32.696Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH8/</loc>
-    <lastmod>2025-04-24T22:27:19.704Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/inverse-quadratic-interpolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH9/Backward-Euler</loc>
-    <lastmod>2025-12-04T08:09:07.567Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch5/multiplicity</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH9/Forward-Euler</loc>
-    <lastmod>2025-12-04T08:09:11.760Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/hessian-matrix</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH9/Runge-Kutta-method</loc>
-    <lastmod>2025-12-04T08:09:14.994Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/lagrangian-function</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH9/Trapezoidal-Rule</loc>
-    <lastmod>2025-12-04T08:09:40.649Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/coercive</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/CH9/</loc>
-    <lastmod>2025-05-13T11:22:23.938Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/convex</loc>
+    <lastmod>2026-12-15T03:56:17.209Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/Recap</loc>
-    <lastmod>2025-12-04T07:52:10.443Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/critical-points</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/</loc>
-    <lastmod>2025-03-05T20:55:25.200Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/gradient</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/matrix</loc>
-    <lastmod>2025-12-04T07:51:59.778Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/NumericalAnalysis/readme</loc>
-    <lastmod>2025-08-21T01:09:32.455Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/level-set</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/</loc>
-    <lastmod>2025-03-05T20:55:38.617Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/bfgs-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/Darboux-integral</loc>
-    <lastmod>2025-12-04T08:19:23.504Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/conjugate-gradient-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/Power-theory</loc>
-    <lastmod>2025-12-04T08:20:42.689Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/gauss-newton-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/Riemann-integral</loc>
-    <lastmod>2025-12-04T08:21:19.642Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/levenberg-marquardt-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/Trigonometry</loc>
-    <lastmod>2025-12-04T08:21:25.668Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/newton's-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/differentiable</loc>
-    <lastmod>2025-12-04T08:58:40.761Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/nonlinear-least-squares</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/integrable</loc>
-    <lastmod>2025-12-04T08:19:56.734Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/multi/steepest-descent-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/integral</loc>
-    <lastmod>2025-12-04T08:20:10.047Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/single/golden-section-search</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/mesh</loc>
-    <lastmod>2025-12-04T08:20:23.652Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/single/newton%E2%80%99s-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/partition</loc>
-    <lastmod>2025-12-04T08:20:39.253Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/single/successive-parabolic-interpolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/proofs/Final-Review-problems</loc>
-    <lastmod>2025-12-04T08:11:06.320Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch6/unimodal</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/proofs/Problem-of-class-38</loc>
-    <lastmod>2025-12-04T08:11:10.312Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/chebyshev-polynomials</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/integrableAndDiff/proofs/Proofs-of-pi</loc>
-    <lastmod>2025-12-04T08:19:17.380Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/chebyshev-interpolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/readme</loc>
-    <lastmod>2025-12-04T08:34:34.492Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/lagrange-interpolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/Cauchy-sequence</loc>
-    <lastmod>2025-12-04T08:23:29.285Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/legendre-polynomials</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/Delta-ball</loc>
-    <lastmod>2025-12-04T08:24:55.632Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/runge's-phenomenon</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/Lipschitz</loc>
-    <lastmod>2025-12-04T08:25:02.628Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/splines</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/Metric-Space</loc>
-    <lastmod>2025-12-04T08:25:07.998Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/basis-function</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/bounded</loc>
-    <lastmod>2025-12-04T08:23:25.526Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/closed</loc>
-    <lastmod>2025-12-04T08:23:32.325Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/orthogonal-polynomial-interpolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/closure</loc>
-    <lastmod>2025-12-04T08:23:35.220Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch7/weighted-inner-product</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/cluster-points</loc>
-    <lastmod>2025-12-04T08:23:38.681Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/gaussian-quadrature</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/compact</loc>
-    <lastmod>2025-12-04T08:23:41.628Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/newton-cotes-quadrature</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/complete</loc>
-    <lastmod>2025-12-04T08:23:48.569Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/quadrature</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/connected</loc>
-    <lastmod>2025-12-04T08:23:53.535Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/richardson-extrapolation</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/continue</loc>
-    <lastmod>2025-12-04T08:58:32.876Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/basic-difference</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/convergent</loc>
-    <lastmod>2025-12-04T08:24:46.755Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch8/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/convex-set</loc>
-    <lastmod>2025-12-04T08:24:52.573Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch9/backward-euler</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/interval</loc>
-    <lastmod>2025-12-04T08:24:58.796Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch9/forward-euler</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/neighborhood</loc>
-    <lastmod>2025-12-04T08:25:11.910Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch9/runge-kutta-method</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/open-cover</loc>
-    <lastmod>2025-12-04T08:25:16.016Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch9/trapezoidal-rule</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/open-set</loc>
-    <lastmod>2025-12-04T08:25:20.261Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/ch9/</loc>
+    <lastmod>2026-06-05T07:22:52.510Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/path-connected</loc>
-    <lastmod>2025-12-04T08:25:33.938Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/matrix</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/proofs/3-lemmas-of-class-28</loc>
-    <lastmod>2025-12-04T08:21:35.142Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/numericalanalysis/readme</loc>
+    <lastmod>2026-12-15T20:26:01.270Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/proofs/Practice-of-exam-2</loc>
-    <lastmod>2025-12-04T08:22:46.206Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/darboux-integral</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/proofs/Problem-of-OH-after-class-28</loc>
-    <lastmod>2025-12-04T08:23:11.795Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/power-theory</loc>
+    <lastmod>2026-12-15T03:53:57.839Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/proofs/proof-of-Thm-15.1</loc>
-    <lastmod>2025-12-04T08:23:15.128Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/riemann-integral</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/proofs/proof-of-Thm-21.7</loc>
-    <lastmod>2025-12-04T08:23:19.490Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/trigonometry</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/sequentially-Closed</loc>
-    <lastmod>2025-12-04T08:25:38.030Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/differentiable</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/sequentially-compact</loc>
-    <lastmod>2025-12-04T08:26:31.690Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/integrable</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/sequentially-continue</loc>
-    <lastmod>2025-12-04T08:25:46.621Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/integral</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/subcover</loc>
-    <lastmod>2025-12-04T08:26:55.067Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/mesh</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/totally-bounded</loc>
-    <lastmod>2025-12-04T08:26:58.480Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/partition</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/uniform-limit</loc>
-    <lastmod>2025-12-04T08:27:03.808Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/proofs/final-review-problems</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/RealAnalysis/sequences/uniformly-continue</loc>
-    <lastmod>2025-12-04T08:27:07.716Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/proofs/problem-of-class-38</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
-    <loc>https://ikuyo.dev/math-notes/</loc>
-    <lastmod>2025-03-05T20:55:09.499Z</lastmod>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/integrableanddiff/proofs/proofs-of-pi</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/readme</loc>
+    <lastmod>2026-12-15T20:26:09.925Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/cauchy-sequence</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/delta-ball</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/lipschitz</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/metric-space</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/bijective</loc>
+    <lastmod>2026-11-04T00:48:54.199Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/bounded</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/closed</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/closure</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/cluster-points</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/compact</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/complete</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/connected</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/continue</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/convergent</loc>
+    <lastmod>2026-08-27T15:32:23.214Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/convex-set</loc>
+    <lastmod>2026-12-15T03:58:16.870Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/injective</loc>
+    <lastmod>2026-11-04T00:48:54.197Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/interval</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/neighborhood</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/open-cover</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/open-set</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/path-connected</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/proofs/3-lemmas-of-class-28</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/proofs/practice-of-exam-2</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/proofs/problem-of-oh-after-class-28</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/proofs/proof-of-thm-15.1</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/proofs/proof-of-thm-21.7</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/sequentially-closed</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/sequentially-compact</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/sequentially-continue</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/subcover</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/surjective</loc>
+    <lastmod>2026-11-04T00:48:54.198Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/totally-bounded</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/uniform-limit</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/realanalysis/sequences/uniformly-continue</loc>
+    <lastmod>2026-06-05T07:22:52.509Z</lastmod>
   </url><url>
     <loc>https://ikuyo.dev/math-notes/readme</loc>
-    <lastmod>2026-04-25T05:21:19.532Z</lastmod>
+    <lastmod>2026-12-15T20:38:05.218Z</lastmod>
+  </url><url>
+    <loc>https://ikuyo.dev/math-notes/tags/</loc>
+    <lastmod>2026-12-15T20:50:03.533Z</lastmod>
   </url></urlset>

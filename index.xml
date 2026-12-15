@@ -1,70 +1,70 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
     <channel>
-      <title>Eritque Arcus Math Notes</title>
+      <title>Eritque Arcus Course Notes</title>
       <link>https://ikuyo.dev/math-notes</link>
-      <description>Last 10 notes on Eritque Arcus Math Notes</description>
+      <description>Last 10 notes on Eritque Arcus Course Notes</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>The Poetic Edda</title>
-    <link>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/The-Poetic-Edda</link>
-    <guid>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/lit/The-Poetic-Edda</guid>
-    <description><![CDATA[ It mainly separate to two parts: poems about gods and human heroes. ]]></description>
-    <pubDate>Sun, 03 May 2026 01:41:25 GMT</pubDate>
-  </item><item>
     <title>readme</title>
     <link>https://ikuyo.dev/math-notes/readme</link>
     <guid>https://ikuyo.dev/math-notes/readme</guid>
     <description><![CDATA[  This part of website are some random notes I made for some advance mathematics courses I took. ]]></description>
-    <pubDate>Sat, 25 Apr 2026 05:21:19 GMT</pubDate>
-  </item><item>
-    <title>Byzantine</title>
-    <link>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Byzantine</link>
-    <guid>https://ikuyo.dev/math-notes/MedievalLiteratureAndCulture/Byzantine</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 25 Apr 2026 01:42:28 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 20:38:05 GMT</pubDate>
   </item><item>
     <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/readme</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/readme</guid>
+    <link>https://ikuyo.dev/math-notes/realanalysis/readme</link>
+    <guid>https://ikuyo.dev/math-notes/realanalysis/readme</guid>
+    <description><![CDATA[ This note is outcome of Fall 24 Math 444. Elementary Real Analysis in UIUC, taught by professor Marius Junge. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:26:09 GMT</pubDate>
+  </item><item>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/numericalanalysis/readme</link>
+    <guid>https://ikuyo.dev/math-notes/numericalanalysis/readme</guid>
+    <description><![CDATA[ This note is outcome of Spring 25 CS 450. Numerical Analysis in UIUC taught by instructor Paul Fischer. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:26:01 GMT</pubDate>
+  </item><item>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/medievalliteratureandculture/readme</link>
+    <guid>https://ikuyo.dev/math-notes/medievalliteratureandculture/readme</guid>
+    <description><![CDATA[ This note is outcome of Fall 25 MDVL 201. Medieval Lit and Culture in UIUC, taught by professor Koepke Carson. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:25:47 GMT</pubDate>
+  </item><item>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/readme</link>
+    <guid>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/readme</guid>
     <description><![CDATA[ This note is outcome of Fall 25 CS 374. Intro to Algs &amp; Models of Comp in UIUC, taught by professor Emily Fox and Jeff Erickson. ]]></description>
-    <pubDate>Fri, 12 Dec 2025 00:25:42 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 20:25:25 GMT</pubDate>
   </item><item>
-    <title>Topological sort</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Topological-sort</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Topological-sort</guid>
-    <description><![CDATA[  Note 1: it’s not possible to do topological order for non DAG graph Note 2: there can be multiple topological order Backward implementation by DFS pseudo-code #import &quot;@preview/algo:0.3.6&quot;: algo, i, d, comment, code #let sc(body) = {smallcaps(text(font:&quot;&quot;)[#body])} #algo( title:... ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:14:09 GMT</pubDate>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/differentialequation/readme</link>
+    <guid>https://ikuyo.dev/math-notes/differentialequation/readme</guid>
+    <description><![CDATA[ This note is outcome of SP 2025 MATH 441. Differential Equations in UIUC, taught by professor Nikolaos Tzirakis. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:25:11 GMT</pubDate>
   </item><item>
-    <title>Tarjan</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Tarjan</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Tarjan</guid>
-    <description><![CDATA[ To mark strong components. ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:14:03 GMT</pubDate>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/readme</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/readme</guid>
+    <description><![CDATA[ This note is outcome of FA 2026 CS 6260. Applied Cryptography in GaTech, taught by professor Alexandra (Sasha) Boldyreva. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:24:59 GMT</pubDate>
   </item><item>
-    <title>Kosaraju and Sharir</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Kosaraju-and-Sharir</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Kosaraju-and-Sharir</guid>
-    <description><![CDATA[ For marking strong components. ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:13:58 GMT</pubDate>
+    <title>readme</title>
+    <link>https://ikuyo.dev/math-notes/advancearchitecture/readme</link>
+    <guid>https://ikuyo.dev/math-notes/advancearchitecture/readme</guid>
+    <description><![CDATA[ This note is outcome of FA 2026 CS 6290. High Performance Computer Architecture in GaTech, taught by professor Milos Prvulovic. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:24:53 GMT</pubDate>
   </item><item>
-    <title>Dijkstra</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Dijkstra</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Dijkstra</guid>
-    <description><![CDATA[ For shortest walk in weighted DAG. ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:13:52 GMT</pubDate>
+    <title>Composite Scheme</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/composite-scheme</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/composite-scheme</guid>
+    <description><![CDATA[ Assuming we are building an authenticated encryption scheme cal(A E) = (cal(K), cal(E), cal(D)) by A IND-CPA symmetric encryption scheme cal(S E) = (cal(K)&#039;, cal(E)&#039;, cal(D)&#039;) A PRFs F: {0,1}^k times {0, 1}^* -&gt; {0, 1}^n consider a key K = K_e || K_m, for cal(A E), where K_e for ca... ]]></description>
+    <pubDate>Tue, 15 Dec 2026 20:23:25 GMT</pubDate>
   </item><item>
-    <title>Depth-first search</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Depth-first-search</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Depth-first-search</guid>
-    <description><![CDATA[ To find shortest walk. ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:13:48 GMT</pubDate>
-  </item><item>
-    <title>Bellman-Ford</title>
-    <link>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Bellman-Ford</link>
-    <guid>https://ikuyo.dev/math-notes/IntroToAlgs-and-ModelsOfComp/graph/algorithms/Bellman-Ford</guid>
-    <description><![CDATA[ Find the shortest walk with negative weighted edges, but not cycle. ]]></description>
-    <pubDate>Sat, 06 Dec 2025 00:13:28 GMT</pubDate>
+    <title>algorithms</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/algorithms</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/algorithms</guid>
+    <description><![CDATA[ Add a + b O(|a| + |b|). linear Multiplication a times b O(|a| times |b|). ]]></description>
+    <pubDate>Tue, 15 Dec 2026 05:40:49 GMT</pubDate>
   </item>
     </channel>
   </rss>
