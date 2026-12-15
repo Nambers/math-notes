@@ -11,7 +11,7 @@ await Promise.all([
   import("./static/scripts/script-9-eeae8515.js"),
   import("./static/scripts/script-10-919cc9ec.js"),
   import("./static/scripts/script-11-a1dbd1b3.js"),
-  import("./static/scripts/script-12-54d56322.js"),
+  import("./static/scripts/script-12-b733e241.js"),
   import("./static/scripts/script-13-0b564453.js"),
   import("./static/scripts/script-14-f21363ca.js")
 ]);
