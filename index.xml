@@ -7,64 +7,64 @@
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
     <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/readme</link>
-    <guid>https://ikuyo.dev/math-notes/readme</guid>
-    <description><![CDATA[  This part of website are some random notes I made for some courses I took in universities. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 22:29:40 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/realanalysis/readme</link>
-    <guid>https://ikuyo.dev/math-notes/realanalysis/readme</guid>
-    <description><![CDATA[ This note is outcome of Fall 24 Math 444. Elementary Real Analysis in UIUC, taught by professor Marius Junge. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:26:09 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/numericalanalysis/readme</link>
-    <guid>https://ikuyo.dev/math-notes/numericalanalysis/readme</guid>
-    <description><![CDATA[ This note is outcome of Spring 25 CS 450. Numerical Analysis in UIUC taught by instructor Paul Fischer. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:26:01 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/medievalliteratureandculture/readme</link>
-    <guid>https://ikuyo.dev/math-notes/medievalliteratureandculture/readme</guid>
-    <description><![CDATA[ This note is outcome of Fall 25 MDVL 201. Medieval Lit and Culture in UIUC, taught by professor Koepke Carson. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:25:47 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/readme</link>
-    <guid>https://ikuyo.dev/math-notes/introtoalgs-and-modelsofcomp/readme</guid>
-    <description><![CDATA[ This note is outcome of Fall 25 CS 374. Intro to Algs &amp; Models of Comp in UIUC, taught by professor Emily Fox and Jeff Erickson. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:25:25 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/differentialequation/readme</link>
-    <guid>https://ikuyo.dev/math-notes/differentialequation/readme</guid>
-    <description><![CDATA[ This note is outcome of SP 2025 MATH 441. Differential Equations in UIUC, taught by professor Nikolaos Tzirakis. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:25:11 GMT</pubDate>
-  </item><item>
-    <title>readme</title>
     <link>https://ikuyo.dev/math-notes/appliedcryptography/readme</link>
     <guid>https://ikuyo.dev/math-notes/appliedcryptography/readme</guid>
     <description><![CDATA[ This note is outcome of FA 2026 CS 6260. Applied Cryptography in GaTech, taught by professor Alexandra (Sasha) Boldyreva. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:24:59 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 03:45:44 GMT</pubDate>
   </item><item>
-    <title>readme</title>
-    <link>https://ikuyo.dev/math-notes/advancearchitecture/readme</link>
-    <guid>https://ikuyo.dev/math-notes/advancearchitecture/readme</guid>
-    <description><![CDATA[ This note is outcome of FA 2026 CS 6290. High Performance Computer Architecture in GaTech, taught by professor Milos Prvulovic. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:24:53 GMT</pubDate>
+    <title>signcryption</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/signcryption</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/signcryption</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:44:53 GMT</pubDate>
   </item><item>
-    <title>Composite Scheme</title>
-    <link>https://ikuyo.dev/math-notes/appliedcryptography/composite-scheme</link>
-    <guid>https://ikuyo.dev/math-notes/appliedcryptography/composite-scheme</guid>
-    <description><![CDATA[ Assuming we are building an authenticated encryption scheme cal(A E) = (cal(K), cal(E), cal(D)) by A IND-CPA symmetric encryption scheme cal(S E) = (cal(K)&#039;, cal(E)&#039;, cal(D)&#039;) A PRFs F: {0,1}^k times {0, 1}^* -&gt; {0, 1}^n consider a key K = K_e || K_m, for cal(A E), where K_e for ca... ]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:23:25 GMT</pubDate>
+    <title>PGP</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/pgp</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/pgp</guid>
+    <description><![CDATA[  Pretty Good Privacy . ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:37:30 GMT</pubDate>
   </item><item>
-    <title>algorithms</title>
-    <link>https://ikuyo.dev/math-notes/appliedcryptography/algorithms</link>
-    <guid>https://ikuyo.dev/math-notes/appliedcryptography/algorithms</guid>
-    <description><![CDATA[ Add a + b O(|a| + |b|). linear Multiplication a times b O(|a| times |b|). ]]></description>
-    <pubDate>Tue, 15 Dec 2026 05:40:49 GMT</pubDate>
+    <title>OCSP</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/ocsp</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/ocsp</guid>
+    <description><![CDATA[  Online Certificate Status Protocol . ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:36:58 GMT</pubDate>
+  </item><item>
+    <title>UF-CMA</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/advisories/uf-cma</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/advisories/uf-cma</guid>
+    <description><![CDATA[  Unforge-ability under chosen message attack For MAC Consider Pi = (cal(K), cal(M A C), cal(V F))\ K = cal(K)(dot) #import &quot;@preview/algo:0.3.6&quot;: algo, i, d, comment, code #algo( title: $E X P_Pi^&quot;uf-cma&quot;$, parameters: ($cal(A)$,), fill: rgb(255, 255, 255, 20) )[ $K &lt;-^\$ cal(... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:35:31 GMT</pubDate>
+  </item><item>
+    <title>RSA signature</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/rsa-signature</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/rsa-signature</guid>
+    <description><![CDATA[  RSA based digital signature RSA plain signature scheme #import &quot;@preview/algo:0.3.6&quot;: algo, i, d, comment, code #algo( title: $cal(K)$, parameters: ($k$,), fill: rgb(255, 255, 255, 20) )[ $((N, e), (N, p, q, d)) &lt;-^\$ cal(K)_&quot;rsa&quot; (k)$\ return $((N, e), (N, p, q, d))$ ] \ #al... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:35:19 GMT</pubDate>
+  </item><item>
+    <title>PKCS1</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/pkcs1</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/pkcs1</guid>
+    <description><![CDATA[ For p k =(N, e), s k = (N, d), where n = |N|_8 = 128, m= |M|_8 &lt;= n - 11, C in ZZ_N^* #import &quot;@preview/algo:0.3.6&quot;: algo, i, d, comment, code #algo( title: $cal(E)_(N, e)$, parameters: ($M$,), fill: rgb(255, 255, 255, 20) )[ $&quot;Pad&quot; &lt;-^\$ ({0, 1}^8 - {00})^(n - m - 3)$\ $x ... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:34:22 GMT</pubDate>
+  </item><item>
+    <title>DL signature</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/dl-signature</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/dl-signature</guid>
+    <description><![CDATA[ ElGamal with hashing For G = ZZ_p^* = chevron.l g chevron.r where p is a prime, and H: {0, 1}^* -&gt; ZZ_(p - 1) a hash function #import &quot;@preview/algo:0.3.6&quot;: algo, i, d, comment, code #algo( title: $cal(K)$, fill: rgb(255, 255, 255, 20) )[ $x &lt;-^\$ ZZ_(p - 1); X &lt;- g^x mod p$\ retu... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 03:30:15 GMT</pubDate>
+  </item><item>
+    <title>implementation issues</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/implementation-issues</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/implementation-issues</guid>
+    <description><![CDATA[ Not using right primitives e.g. key size and block size too small. Using constructs without security proof e.g. using ECB mode. ]]></description>
+    <pubDate>Thu, 17 Dec 2026 02:24:00 GMT</pubDate>
+  </item><item>
+    <title>RSA</title>
+    <link>https://ikuyo.dev/math-notes/appliedcryptography/rsa</link>
+    <guid>https://ikuyo.dev/math-notes/appliedcryptography/rsa</guid>
+    <description><![CDATA[ Thm 1 For an order function phi(N) = |ZZ_N^*|, two elements e, d in ZZ_phi(N)^*, where e d equiv 1 (mod phi(N)), then (forall x in ZZ_N^*) (x^e)^d equiv x (mod N) proof: because of order definition &amp; (x^e)^d equiv x^(e d) (mod N)\ ==&gt; &amp; (x^e)^d equiv x^(e d mod phi (N)) (mod N)\ ==&gt; &a... ]]></description>
+    <pubDate>Thu, 17 Dec 2026 02:23:50 GMT</pubDate>
   </item>
     </channel>
   </rss>
